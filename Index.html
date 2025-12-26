@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Il Replicante</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #0a0a0a;
+      color: #f8f4e9;
+      font-family: 'Cormorant Garamond', serif;
+      line-height: 1.8;
+      padding: 0;
+      margin: 0;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1.5rem 2rem;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      margin-bottom: 1.5rem;
+      color: #f8f4e9;
+    }
+
+    .bio {
+      max-width: 700px;
+      margin: 0 auto 2.5rem;
+      font-size: 1.15rem;
+      text-align: center;
+      padding: 0 1.5rem;
+    }
+
+    .video-container {
+      display: flex;
+      justify-content: center;
+      margin: 2rem 0 3rem;
+      padding: 0 1.5rem;
+    }
+
+    .video-container iframe {
+      width: 100%;
+      max-width: 640px;
+      height: 360px;
+      border: none;
+      border-radius: 4px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.2rem;
+      margin: 2.5rem 0;
+      padding: 0 1.5rem;
+    }
+
+    .link-item {
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid #d4af37;
+      border-radius: 30px;
+      padding: 0.6rem 1.4rem;
+    }
+
+    .link-item a {
+      color: #d4af37;
+      text-decoration: none;
+      font-size: 1.05rem;
+      font-weight: 500;
+      transition: opacity 0.3s;
+    }
+
+    .link-item a:hover {
+      opacity: 0.8;
+    }
+
+    .contact {
+      text-align: center;
+      margin-top: 2rem;
+      padding: 0 1.5rem;
+      font-size: 1rem;
+    }
+
+    .contact a {
+      color: #d4af37;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem 1.5rem;
+      color: #555;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 2.2rem; }
+      .video-container iframe { height: 220px; }
+      .bio { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>IL REPLICANTE</h1>
+    <div class="bio">
+      Il Replicante è un cantautore che fonde storia, mito e introspezione in brani carichi di atmosfera. Con <em>“Sandokan – Il rimorso del soldato”</em>, rivisita la leggenda del pirata malese attraverso una lente poetica e umana, esplorando il peso della guerra, il senso di colpa e la ricerca di redenzione.
+    </div>
+  </header>
+
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/embed/U8r6nKzYJ1c" allowfullscreen></iframe>
+  </div>
+
+  <div class="links">
+    <div class="link-item">
+      <a href="https://open.spotify.com/track/5JmQzGvYhXhG4v6eR0j8iP" target="_blank">Ascolta su Spotify</a>
+    </div>
+    <div class="link-item">
+      <a href="https://music.apple.com/it/album/sandokan-il-rimorso-del-soldato/1728495632?i=1728495633" target="_blank">Ascolta su Apple Music</a>
+    </div>
+    <div class="link-item">
+      <a href="https://www.instagram.com/il_replicante_music/" target="_blank">Segui su Instagram</a>
+    </div>
+  </div>
+
+  <div class="contact">
+    <a href="mailto:kaitanik@gmail.com">kaitanik@gmail.com</a>
+  </div>
+
+  <footer>
+    &copy; 2025 Il Replicante. Tutti i diritti riservati.
+  </footer>
+
+</body>
+</html>
